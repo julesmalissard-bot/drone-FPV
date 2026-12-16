@@ -1,2 +1,2 @@
 # drone-FPV
-https://julesmalissard-bot.github.io/droneFPV/
+https://julesmalissard-bot.github.io/drone-FPV/
